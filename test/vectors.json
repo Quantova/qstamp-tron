@@ -1,0 +1,97 @@
+{
+  "note": "TRON bound Qstamp commitment vectors. contract and sender are 20 byte accounts in hex, the runners wrap them as the 21 byte 0x41 TRON address. Both the JavaScript SDK and the Python mirror must print identical root and commitment for every vector.",
+  "genesis_note": "genesis is the chain genesis block id, 64 lowercase hex. The value here is a fixed test genesis.",
+  "vectors": [
+    {
+      "name": "single_record",
+      "genesis": "00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+      "contract": "a614e6d4f3b3d9f1b7c0a2e5d8c7b6a594837261",
+      "sender": "f1e2d3c4b5a697887766554433221100ffeeddcc",
+      "kind": "6",
+      "records": [
+        {
+          "alg": "sha3-256",
+          "digest": "1111111111111111111111111111111111111111111111111111111111111111",
+          "salt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "name": "two_records",
+      "genesis": "00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+      "contract": "a614e6d4f3b3d9f1b7c0a2e5d8c7b6a594837261",
+      "sender": "f1e2d3c4b5a697887766554433221100ffeeddcc",
+      "kind": "6",
+      "records": [
+        {
+          "alg": "sha3-256",
+          "digest": "2222222222222222222222222222222222222222222222222222222222222222",
+          "salt": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "alg": "sha256",
+          "digest": "3333333333333333333333333333333333333333333333333333333333333333",
+          "salt": "ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc3"
+        }
+      ]
+    },
+    {
+      "name": "three_records",
+      "genesis": "0000000000000000090f5f6a1c3e8b2d4a6c8e0f1a3b5c7d9e0f1a2b3c4d5e6f",
+      "contract": "0102030405060708090a0b0c0d0e0f1011121314",
+      "sender": "141312111009080706050403020100ffeeddccbb",
+      "kind": "11",
+      "records": [
+        {
+          "alg": "sha3-256",
+          "digest": "4444444444444444444444444444444444444444444444444444444444444444",
+          "salt": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd44"
+        },
+        {
+          "alg": "sha3-256",
+          "digest": "5555555555555555555555555555555555555555555555555555555555555555",
+          "salt": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "alg": "sha256",
+          "digest": "6666666666666666666666666666666666666666666666666666666666666666",
+          "salt": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff66"
+        }
+      ]
+    },
+    {
+      "name": "five_records",
+      "genesis": "0000000000000000090f5f6a1c3e8b2d4a6c8e0f1a3b5c7d9e0f1a2b3c4d5e6f",
+      "contract": "0102030405060708090a0b0c0d0e0f1011121314",
+      "sender": "141312111009080706050403020100ffeeddccbb",
+      "kind": "40000",
+      "records": [
+        {
+          "alg": "sha3-256",
+          "digest": "7777777777777777777777777777777777777777777777777777777777777777",
+          "salt": "1212121212121212121212121212121212121212121212121212121212121277"
+        },
+        {
+          "alg": "sha3-256",
+          "digest": "8888888888888888888888888888888888888888888888888888888888888888",
+          "salt": "3434343434343434343434343434343434343434343434343434343434343488"
+        },
+        {
+          "alg": "sha3-256",
+          "digest": "9999999999999999999999999999999999999999999999999999999999999999",
+          "salt": "5656565656565656565656565656565656565656565656565656565656565699"
+        },
+        {
+          "alg": "sha256",
+          "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "salt": "78787878787878787878787878787878787878787878787878787878787878aa"
+        },
+        {
+          "alg": "sha3-256",
+          "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "salt": "9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9abb"
+        }
+      ]
+    }
+  ]
+}

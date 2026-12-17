@@ -1,0 +1,34 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  three-language-agreement:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+      - name: compute in three languages
+        run: |
+          node test/run.mjs test/vectors.json > out.node.txt
+          python3 tools/commitment_check.py test/vectors.json > out.py.txt
+          ( cd go && go run . ../test/vectors.json ) > out.go.txt
+      - name: they must agree
+        run: |
+          diff out.node.txt out.py.txt
+          diff out.node.txt out.go.txt
+      - name: verify the receipt and reject a tampered one
+        run: |
+          node src/verify.mjs receipt.json
+          python3 tools/tron_verify.py receipt.json
+          ( cd go && go run . verify ../receipt.json )

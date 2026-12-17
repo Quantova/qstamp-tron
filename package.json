@@ -1,0 +1,45 @@
+{
+  "name": "@quantovainc/qstamp-tron",
+  "version": "0.1.0",
+  "description": "Post quantum content timestamp anchoring for the TRON network",
+  "type": "module",
+  "license": "Apache-2.0 OR MIT",
+  "author": "Paul O'Neil, founder of Quantova",
+  "homepage": "https://github.com/Quantova/qstamp-tron",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quantova/qstamp-tron.git"
+  },
+  "exports": {
+    "./commitment": "./src/commitment.mjs",
+    "./verify": "./src/verify.mjs",
+    "./finality": "./src/finality.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs test/vectors.json && node src/verify.mjs receipt.json",
+    "verify": "node src/verify.mjs receipt.json",
+    "finality": "node src/finality.mjs receipt.json",
+    "anchor": "node src/anchor.mjs"
+  },
+  "peerDependencies": {
+    "tronweb": "6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "tronweb": {
+      "optional": true
+    }
+  },
+  "files": [
+    "contracts/",
+    "src/",
+    "tools/",
+    "go/",
+    "test/",
+    "receipt.json",
+    "README.md",
+    "NOTICE",
+    "AUTHORS",
+    "LICENSE-APACHE",
+    "LICENSE-MIT"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chain": {
+    "id": "nile",
+    "genesis": "0000000000000000d698d4192c56cb6be724a558448e2684802de4d6cd8690dc"
+  },
+  "contract": "TWvqfe9MnbUCCvxJCgxWFZ1QNrQdjwNsNY",
+  "kind": "6",
+  "sender": "TLpbbxucLcokikUfEVUYPoUJyWzKo3fGrf",
+  "record": {
+    "alg": "sha3-256",
+    "digest": "17161eea0da58e1eb08a7c0617f7dd1c619a5c8958067c72d501f640cbf971f9",
+    "salt": "9fb83af9a924579fe3fd6786757f9320abed2fd03e2b4e8db6c7824fd47d6a51"
+  },
+  "proof": {
+    "index": 0,
+    "size": 1,
+    "path": []
+  },
+  "root": "b6c7fb424dbf102b799c793269809a443545761bd4d3372bdcb1da49c69607ca",
+  "anchor": {
+    "sender": "TLpbbxucLcokikUfEVUYPoUJyWzKo3fGrf",
+    "tx": "362617f9e05e61058983c8ae2fe78cd77eb37d015bcabbef48c8a8bb3ec4ce28",
+    "block": 73644276,
+    "commitment": "63bce58542f9f4321327482bc35594a7816195c5ef1360fc6d451445fe5fd58e"
+  }
+}

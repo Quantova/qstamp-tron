@@ -1,0 +1,7 @@
+node_modules/
+.account.json
+*.key
+build/
+go/qstamp-tron-verify
+__pycache__/
+*.pyc
